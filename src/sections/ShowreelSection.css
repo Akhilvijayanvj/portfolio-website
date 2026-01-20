@@ -1,0 +1,66 @@
+/* Showreel Styles */
+.showreel-section {
+    padding: 0;
+    position: relative;
+    height: 60vh;
+    min-height: 500px;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.showreel-container {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.showreel-placeholder-bg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.6;
+}
+
+.play-btn-wrapper {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    z-index: 10;
+    cursor: pointer;
+}
+
+.play-btn {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    transition: all 0.3s ease;
+    color: white;
+}
+
+.play-btn-wrapper:hover .play-btn {
+    background: white;
+    color: black;
+    transform: scale(1.1);
+}
+
+.play-text {
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
